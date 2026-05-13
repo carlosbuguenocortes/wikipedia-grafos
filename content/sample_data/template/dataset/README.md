@@ -34,5 +34,5 @@ python main.py
 
 ## Integrantes
 
-* Tu nombre
-* Nombre compañero
+* Carlos Bugueño
+* Constantino Bekios
