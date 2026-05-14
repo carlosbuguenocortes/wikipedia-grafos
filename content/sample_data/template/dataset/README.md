@@ -36,3 +36,6 @@ python main.py
 
 * Carlos Bugueño
 * Constantino Bekios
+* Vicente Moyano
+
+  
